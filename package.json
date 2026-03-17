@@ -1,0 +1,13 @@
+{
+  "name": "rpa-pdf-crawler",
+  "version": "1.0.0",
+  "description": "RPA crawler to search address and download PDF from Cook County Assessor",
+  "main": "crawler.js",
+  "scripts": {
+    "crawl": "node crawler.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.42.1"
+  }
+}

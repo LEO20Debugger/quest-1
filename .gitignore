@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+coverage/
+*.lcov
+
+# Sample and output files
+downlaoded-pdfs/
+paper-1-HorizonMath__Measuring_AI_Progress_Towar.pdf
+paper-2-Saddle_Point_Evasion_via_Curvature_Regul.pdf
+paper-3-SmartSearch__How_Ranking_Beats_Structure.pdf
+
+# Logs
+logs/
+*.log
